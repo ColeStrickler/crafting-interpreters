@@ -1,0 +1,21 @@
+var swag = 4;
+
+
+while(swag != 0)
+{
+    print swag;
+    swag = swag - 1;
+}
+
+var x = 0;
+for (var i = 0; i < 99; i = i + 1;)
+{
+    var y = 0;
+    for (var z = 0; z < 50; z = z + 1;)
+    {
+        y = y + z;
+    }
+    x = x + y;
+}
+
+print x;

@@ -1,0 +1,5 @@
+VAR: Line: 1, 0-3
+IDENTIFIER: language : Line: 1, 4-12
+EQUAL: Line: 1, 13-14
+NUMBER: 2.111000 : Line: 1, 15-20
+END_OF_FILE: Line: 1, 15-20
